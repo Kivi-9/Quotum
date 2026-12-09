@@ -1,0 +1,49 @@
+
+> quotum-backend@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 20:30:32 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+Failed to start server: Error: The default query engine type (Node-API, "library") is currently not supported for 32bit Node. Please set `engineType = "binary"` in the "generator" block of your "schema.prisma" file (or use the environment variables "PRISMA_CLIENT_ENGINE_TYPE=binary" and/or "PRISMA_CLI_QUERY_ENGINE_TYPE=binary".)
+    at Qn (D:\Quotum\backend\node_modules\@prisma\client\runtime\library.js:4:218)
+    at _r.instantiateLibrary (D:\Quotum\backend\node_modules\@prisma\client\runtime\library.js:111:12540)
+    at new _r (D:\Quotum\backend\node_modules\@prisma\client\runtime\library.js:111:11737)
+    at hl (D:\Quotum\backend\node_modules\@prisma\client\runtime\library.js:114:71)
+    at new t (D:\Quotum\backend\node_modules\@prisma\client\runtime\library.js:130:3736)
+    at Object.<anonymous> (D:\Quotum\backend\src\lib\prisma.ts:7:3)
+    at Module._compile (node:internal/modules/cjs/loader:1254:14)
+    at Module._compile (D:\Quotum\backend\node_modules\source-map-support\source-map-support.js:568:25)
+    at Module.m._compile (C:\Users\utidi\AppData\Local\Temp\ts-node-dev-hook-503748838327502.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1308:10)
+[INFO] 20:59:55 Restarting: D:\Quotum\backend\src\app.ts has been modified
+Failed to start server: PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at Gr.<anonymous> (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:168:2956)
+    at Gr.emit (node:events:513:28)
+    at addChunk (node:internal/streams/readable:324:12)
+    at readableAddChunk (node:internal/streams/readable:297:9)
+    at Gr.Readable.push (node:internal/streams/readable:234:10)
+    at Gr._pushBuffer (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:369)
+    at Gr._transform (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:199)
+    at Gr.Transform._write (node:internal/streams/transform:175:8)
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10) {
+  clientVersion: '5.22.0',
+  errorCode: 'P1000'
+}
+PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at Gr.<anonymous> (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:168:2956)
+    at Gr.emit (node:events:513:28)
+    at addChunk (node:internal/streams/readable:324:12)
+    at readableAddChunk (node:internal/streams/readable:297:9)
+    at Gr.Readable.push (node:internal/streams/readable:234:10)
+    at Gr._pushBuffer (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:369)
+    at Gr._transform (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:199)
+    at Gr.Transform._write (node:internal/streams/transform:175:8)
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10)
+[ERROR] 20:59:57 PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.

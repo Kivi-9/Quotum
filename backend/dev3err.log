@@ -1,0 +1,58 @@
+Failed to start server: PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at Gr.<anonymous> (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:168:2956)
+    at Gr.emit (node:events:513:28)
+    at addChunk (node:internal/streams/readable:324:12)
+    at readableAddChunk (node:internal/streams/readable:297:9)
+    at Gr.Readable.push (node:internal/streams/readable:234:10)
+    at Gr._pushBuffer (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:369)
+    at Gr._transform (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:199)
+    at Gr.Transform._write (node:internal/streams/transform:175:8)
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10) {
+  clientVersion: '5.22.0',
+  errorCode: 'P1000'
+}
+PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at Gr.<anonymous> (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:168:2956)
+    at Gr.emit (node:events:513:28)
+    at addChunk (node:internal/streams/readable:324:12)
+    at readableAddChunk (node:internal/streams/readable:297:9)
+    at Gr.Readable.push (node:internal/streams/readable:234:10)
+    at Gr._pushBuffer (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:369)
+    at Gr._transform (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:199)
+    at Gr.Transform._write (node:internal/streams/transform:175:8)
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10)
+Failed to start server: PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at Gr.<anonymous> (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:168:2956)
+    at Gr.emit (node:events:513:28)
+    at addChunk (node:internal/streams/readable:324:12)
+    at readableAddChunk (node:internal/streams/readable:297:9)
+    at Gr.Readable.push (node:internal/streams/readable:234:10)
+    at Gr._pushBuffer (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:369)
+    at Gr._transform (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:199)
+    at Gr.Transform._write (node:internal/streams/transform:175:8)
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10) {
+  clientVersion: '5.22.0',
+  errorCode: 'P1000'
+}
+PrismaClientInitializationError: Authentication failed against database server at `localhost`, the provided database credentials for `(not available)` are not valid.
+
+Please make sure to provide valid database credentials for the database server at `localhost`.
+    at Gr.<anonymous> (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:168:2956)
+    at Gr.emit (node:events:513:28)
+    at addChunk (node:internal/streams/readable:324:12)
+    at readableAddChunk (node:internal/streams/readable:297:9)
+    at Gr.Readable.push (node:internal/streams/readable:234:10)
+    at Gr._pushBuffer (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:369)
+    at Gr._transform (D:\Quotum\backend\node_modules\@prisma\client\runtime\binary.js:72:199)
+    at Gr.Transform._write (node:internal/streams/transform:175:8)
+    at writeOrBuffer (node:internal/streams/writable:392:12)
+    at _write (node:internal/streams/writable:333:10)
